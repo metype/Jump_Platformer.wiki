@@ -1,5 +1,4 @@
 # Jump! - A Platformer 
-##The Beginning
 ***
 
 "Jump!" started off as a Scratch project that I worked on for fun, you can still find it [here](https://scratch.mit.edu/projects/337443294/) ,though Scratch 3 likes to forget what the actual image for certain sprites it, so I don't know how long it will work until every sprite is just a '?'.
